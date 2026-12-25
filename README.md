@@ -42,6 +42,8 @@ These analyzers helps in checking common mistakes, usage problems and enforcing 
 
 [**ReSharper Command Line Tools**](https://www.jetbrains.com/help/resharper/ReSharper_Command_Line_Tools.html)  - ReSharper Command Line Tools is a set of free cross-platform standalone tools that help you integrate automatic code quality analysis into your CI, version control or any other server.
 
+[**AgenticArchitect.Guardrails**](https://www.nuget.org/packages/AgenticArchitect.Guardrails) - Roslyn analyzer that fails dotnet build when AI-written C# breaks your layering rules (service locator outside the composition root, DateTime.Now/Random/Guid.NewGuid in Domain or Application).
+
 Visit my site [**Share Tech Links**](https://sharetechlinks.com/)  for curated list of tech related interesting blog links.
 
 ## Usage guide for sample project present in this repository
